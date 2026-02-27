@@ -146,7 +146,7 @@ async function startTranslation() {
       const langName = LANG_NAMES[targetLang] || targetLang;
       currentTranslationLang.value = `正在翻译 ${langName}，请稍等，切勿刷新界面...`;
       
-      const response = await fetch('http://localhost:3001/translate', {
+      const response = await fetch('http://172.30.110.107:9527/translate', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

@@ -9,5 +9,9 @@ module.exports = defineConfig({
     alias: {
       '@': path.resolve(__dirname, './src')
     }
+  },
+  server: {
+    port: 9528,
+    host: true
   }
 })
